@@ -1,6 +1,6 @@
-# Create custom time calculator
+# Create custom time scheduler
 
-if you want job execute in a custom way you mast create a custom time calculator
+if you want job execute in a custom way you mast create a custom time scheduler
 
 in this example we create a custom interval function that behave like builtin
 
@@ -29,16 +29,16 @@ first or option must be like this
 
 ```python
     options = {
-    'calculator': 'custom',
-    'custom_time_calculator': custom_interval,
+    'scheduler': 'custom',
+    'custom_time_scheduler': custom_interval,
     'start_time': datetime.datetime.now(),
     'args': (1,),
 }
 ```
-first detriment calculator 
-`'calculator': 'custom',`
+first detriment scheduler 
+`'scheduler': 'custom',`
 
-in **`custom_time_calculator`** we add the name of or function in this case **`custom_interval`**
+in **`custom_time_scheduler`** we add the name of or function in this case **`custom_interval`**
 #### note : do not use `()` in Front of function name
 after that we must add **start_time** and **args**
 
